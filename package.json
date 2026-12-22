@@ -1,0 +1,18 @@
+{
+  "name": "sti-window-period",
+  "version": "1.0.0",
+  "description": "STI and HIV test window periods with a date calculator: earliest and conclusive test dates after an exposure, plus the 72-hour HIV PEP window. CDC/WHO sourced, doctor-reviewed.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/index.test.js" },
+  "keywords": ["sti", "std", "hiv", "window-period", "pep", "prep", "sexual-health", "public-health", "medical", "health", "dubai", "uae", "calculator"],
+  "author": { "name": "STD TEST Clinic Dubai", "url": "https://stdtest.clinic/" },
+  "contributors": [{ "name": "Dr. Kashif Nabi (DHA-licensed, medical reviewer)", "url": "https://stdtest.clinic/doctor-kashif-nabi/" }],
+  "homepage": "https://stdtest.clinic/window-period-calculator/",
+  "repository": { "type": "git", "url": "git+https://github.com/W3torch1/sti-window-period.git" },
+  "bugs": { "url": "https://github.com/W3torch1/sti-window-period/issues" },
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "publishConfig": { "access": "public", "provenance": true }
+}
