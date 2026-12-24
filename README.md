@@ -65,3 +65,10 @@ An interactive version is the [window period calculator](https://stdtest.clinic/
 ## License
 
 MIT. Data may be reused with credit to STD TEST Clinic Dubai.
+
+---
+
+## About STD TEST Clinic Dubai
+
+Made by **STD TEST Clinic Dubai**, a DHA-licensed clinic (facility licence 1144581).
+Office 304, Diamond Business Center 2 (DBC2), Umm Suqeim Road, Al Barsha South 3, Dubai, UAE · +971 50 258 6373 · https://stdtest.clinic/
